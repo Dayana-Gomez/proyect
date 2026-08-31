@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎀 Cumpleaños 17 🎀</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Comic Sans MS", cursive;
+
+            /* IMAGEN DE FONDO */
+            background-image: url("fondo-kitty.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+
+            color: #5a3040;
+        }
+
+        header {
+            text-align: center;
+            padding: 35px 20px 20px;
+        }
+
+        /* BUSCADOR */
+
+        .buscador {
+            width: 80%;
+            max-width: 650px;
+            margin: auto;
+            padding: 15px 25px;
+
+            background-color: white;
+            border: 3px solid #ff8fbd;
+            border-radius: 40px;
+
+            box-shadow: 0 6px 15px rgba(180, 50, 90, 0.20);
+
+            display: flex;
+            align-items: center;
+            gap: 15px;
+
+            font-size: 32px;
+            font-weight: bold;
+            color: #ed5b9b;
+
+            text-align: left;
+        }
+
+        .subtitulo {
+            font-size: 21px;
+            margin-top: 12px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px white;
+        }
+
+        /* 3 CAJAS */
+
+        .galeria {
+            width: 90%;
+            max-width: 1000px;
+            margin: 25px auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .caja {
+            height: 230px;
+
+            background-color: white;
+            border: 4px solid #ff8fbd;
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            box-shadow: 0 8px 18px rgba(180, 50, 90, 0.25);
+
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .caja:hover {
+            transform: translateY(-7px) scale(1.02);
+            box-shadow: 0 12px 25px rgba(180, 50, 90, 0.35);
+        }
+
+        .caja img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* RESUMEN SIN CAJA */
+
+        .resumen {
+            width: 85%;
+            max-width: 900px;
+            margin: 45px auto;
+
+            text-align: center;
+        }
+
+        .resumen h2 {
+            color: #ed5b9b;
+            font-size: 30px;
+            margin-bottom: 15px;
+
+            text-shadow: 2px 2px 4px white;
+        }
+
+        .resumen p {
+            font-size: 22px;
+            line-height: 1.8;
+            text-align: justify;
+
+            text-shadow: 1px 1px 3px white;
+        }
+
+        /* MENSAJE FINAL */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+
+            color: #ed5b9b;
+            font-weight: bold;
+            font-size: 32px;
+
+            text-shadow: 2px 2px 4px white;
+        }
+
+        /* CELULAR */
+
+        @media (max-width: 700px) {
+
+            .galeria {
+                grid-template-columns: 1fr;
+            }
+
+            .buscador {
+                font-size: 26px;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <header>
+
+       <div class="buscador">
+    <span class="lupa">🔍</span>
+    <span class="nombre">🎀 Para emmy 🎀</span>
+    <span class="menu">☰</span>
+</div>
+
+        <p class="subtitulo">
+            ☆ Felices 17 primaveras  ☆
+        </p>
+
+    </header>
+
+
+    <!-- SOLO 3 IMÁGENES -->
+
+    <div class="galeria">
+
+        <div class="caja">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmVj5iSJLrSoKOpgK7VTEqVWgUoZnvjzniJhEt0wjjjQ&s=10.jpg">
+        </div>
+
+        <div class="caja">
+            <img src="emm.jpg">
+        </div>
+
+        <div class="caja">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrpetMQv2a-6x6ujRKQOKvFzjSvP6iOwxp46MLca1qHg&s=10.jpg">
+        </div>
+
+    </div>
+
+
+    <!-- RESUMEN SIN CAJA -->
+
+    <section class="resumen">
+
+        <h2>🎀 Un día muy especial 🎀</h2>
+
+        <p>
+            Hoy es un día muy especial para ti porque celebramos tus 17 primaveras.
+            Quiero agradecerte por cada momento, cada risa y cada recuerdo
+            que hemos compartido las dos,eres una persona muy especial para mí
+            y me alegra muchísimo poder llamarte mi mejor amiga y tambien hermana.
+            Espero que esta nueva etapa esté llena de felicidad, sueños,
+            aventuras y momentos inolvidables. Nunca cambies esa forma
+            tan bonita de ser y recuerda siempre lo increíble que eres.
+            te deseo un cumpleaños lleno de amor, alegría y muchas
+            cosas bonitas💗🎀
+        </p>
+
+    </section>
+
+
+    <footer>
+        🎀 17 años de una personita increíble 🎀
+        <br>
+        💗 Te quiero muchísimo, emmy 💗
+    </footer>
+
+
+</body>
+</html>
